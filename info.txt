@@ -1,0 +1,2 @@
+This is a React-To-Do-App for creating to-do items for the categories of "Personal", "School" and "Work".
+These items can be filtered by the category the user created.

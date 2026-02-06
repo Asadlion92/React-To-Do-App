@@ -1,0 +1,35 @@
+.header-container {
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-image: linear-gradient(to right, rgb(75, 104, 184), gray);
+}
+
+i {
+    font-size: 30px;
+    color: beige;
+}
+
+.logo {
+    display: flex;
+    width: 160px;
+    justify-content: space-between;
+    align-items: center;
+    color: beige;
+}
+
+select {
+    background-color: rgb(75, 104, 184);
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    color: beige;
+    padding-left: 20px;
+}
+
+select:hover {
+    cursor: pointer;
+}
